@@ -2,9 +2,9 @@
 Contributors: philhoyt
 Tags: flipbook, pdf, catalog, magazine, post-type
 Requires at least: 6.5
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,10 @@ The block template only applies to block themes. A classic theme falls back to i
 No. `flipbook_catalog` is fixed because the template and any outside integration refer to it. The visible labels and the URL slug are the configurable parts.
 
 == Changelog ==
+
+= 1.0.2 =
+* Tested up to WordPress 7.2.
+* Rewrote the readme files in plain English.
 
 = 1.0.1 =
 * Fixed a catalog post being publishable without a PDF. Publishing without one now keeps the post as a draft and shows an error notice.
